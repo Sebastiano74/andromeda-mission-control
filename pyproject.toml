@@ -1,0 +1,17 @@
+[project]
+name = "andromeda-mission-control"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Vito Sebastiano Giaquinta", email = "vitosebastiano.giaquinta@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+andromeda-mission-control = "andromeda_mission_control:main"
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
