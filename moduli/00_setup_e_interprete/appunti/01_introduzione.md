@@ -1,0 +1,2 @@
+# 01 — Introduzione e Setup
+In questa lezione prepariamo la postazione di lavoro. Python è un linguaggio interpretato. Abbiamo installato `uv`, che ci permette di gestire l'ambiente virtuale (la cartella `.venv`) e le dipendenze in modo automatico, leggendo le informazioni dal file `pyproject.toml`.
