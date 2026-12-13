@@ -1,4 +1,7 @@
-# 12 — Il Primo Output e i Tipi
-Per stampare a schermo usiamo la funzione `print()`. In Python ogni dato è un oggetto con un tipo specifico (`int`, `float`, `str`, `bool`). Python è a tipizzazione forte: non possiamo sommare un numero e una stringa senza un casting esplicito (es. `int("3")`).
+# 12 — Il Primo Output
+L'output è tutto ciò che un programma produce verso l'esterno (testo, file, segnali).
+Lo strumento base per mostrare qualcosa a schermo è `print()`. 
+Sintassi: `print("testo da mostrare")`.
+Il codice scritto in un file `.py` resta salvato, e ogni volta che lo eseguiamo, Python esegue le istruzioni in ordine dall'alto verso il basso.
 
-👉 **[Vai all'esercizio pratico 03 (Calcolatrice)](../esercizi/esercizio_03.py)**
+👉 **[Vai all'esercizio pratico 12](../esercizi/esercizio_12.py)**
