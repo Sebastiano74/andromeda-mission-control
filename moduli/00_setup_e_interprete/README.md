@@ -8,7 +8,7 @@ Benvenuto nel primo modulo. Qui prepariamo l'ambiente e impariamo le basi assolu
 3. [Eseguire un file](appunti/11_eseguire_un_file.md)
 4. [Il primo output (print)](appunti/12_il_primo_output.md) ✅
 5. [Commenti e Docstring](appunti/13_i_commenti_e_docstring.md) ✅
-6. [Righe fisiche e logiche](appunti/14_righe_logiche.md) ⏳
+6. [Righe fisiche e logiche](appunti/14_righe_logiche.md) ✅
 
 ## 🏋️ Esercizi Pratici
 Tutti gli esercizi si trovano nella cartella [`esercizi/`](esercizi/).

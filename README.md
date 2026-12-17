@@ -24,9 +24,9 @@ uv run python moduli/00_setup_e_interprete/esercizi/esercizio_01.py
 
 ### Modulo 00 — Setup e Interprete (In corso)
 - [x] Lezione 01–10: Setup, `uv` e il REPL
-- [x] **Lezione 11–12: Eseguire un file e il primo output (`print`)**
-- [x] **Lezione 13: I commenti**
-- [ ] Lezione 14: Righe fisiche e logiche
+- [x] Lezione 11–12: Eseguire un file e il primo output (`print`)
+- [x] Lezione 13: I commenti
+- [x] **Lezione 14: Righe fisiche e logiche**
 - [ ] Lezione 15: Missione — Postazione operativa
 
 ### Prossimi Moduli
